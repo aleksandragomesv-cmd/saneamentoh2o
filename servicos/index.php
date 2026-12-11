@@ -1315,3 +1315,13 @@ function gtag_report_conversion(url) {
   return false;
 }
 </script>
+
+
+
+<script async src="https://www.googletagmanager.com/gtm.js?id=AW-18470907989"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+
